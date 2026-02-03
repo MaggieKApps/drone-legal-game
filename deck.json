@@ -1,0 +1,976 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-02-03T20:10:34Z",
+  "source": "uas-true-false-deck",
+  "notes": "Online-first deck. Edit this file and increment version to push updates to the app. Add optional caseExamples[] per card as needed.",
+  "cards": [
+    {
+      "id": "P-001",
+      "role": "pilot",
+      "topic": "VLOS",
+      "statement": "It is illegal for a remote pilot to lose sight of the drone during an Open category flight.",
+      "answer": true,
+      "explanation": "In the Open category, the remote pilot must maintain VLOS unless a lawful exception applies (e.g., follow‑me mode or an unmanned aircraft observer, where permitted).",
+      "references": [
+        {
+          "label": "2019/947 (UK Implementing Regulation)",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Drone & Model Aircraft Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-002",
+      "role": "pilot",
+      "topic": "BVLOS",
+      "statement": "A pilot may fly beyond visual line of sight in the Open category if the drone has GPS.",
+      "answer": false,
+      "explanation": "BVLOS is not permitted in the Open category. If VLOS can’t be maintained, the operation must be assessed/authorised under the Specific (or Certified) category as applicable.",
+      "references": [
+        {
+          "label": "2019/947 – categories & Open requirements",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Flying drones guidance",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-003",
+      "role": "pilot",
+      "topic": "Airspace",
+      "statement": "A pilot must stop flying if they become aware of an airspace restriction mid-flight.",
+      "answer": true,
+      "explanation": "Airspace restrictions must be complied with during flight; if you become aware you’re at risk of breaching a restriction, you must take immediate action (including discontinuing the flight if necessary).",
+      "references": [
+        {
+          "label": "2019/947 (UK Implementing Regulation)",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Airspace restrictions",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-004",
+      "role": "pilot",
+      "topic": "Height",
+      "statement": "Flying above 120 metres is permitted if no people are nearby.",
+      "answer": false,
+      "explanation": "The Open category has a maximum operating height rule (subject to limited exceptions such as overflying obstacles in accordance with the rules). It does not depend on whether people are nearby.",
+      "references": [
+        {
+          "label": "2019/947 (UK Implementing Regulation)",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-005",
+      "role": "pilot",
+      "topic": "Fitness",
+      "statement": "A remote pilot must be fit to fly in the same way as a driver must be fit to drive.",
+      "answer": true,
+      "explanation": "Fitness to fly is a core duty; if you are unfit (e.g., alcohol/drugs/fatigue/illness), you must not fly.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (responsibilities)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-006",
+      "role": "pilot",
+      "topic": "Thresholds",
+      "statement": "A pilot commits an offence simply because a member of the public feels unsafe.",
+      "answer": false,
+      "explanation": "Offences depend on breaches of legal requirements, not perception alone. However, public concern can be an intelligence/safeguarding trigger and may indicate other offences.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        },
+        {
+          "label": "CAA – Flying drones guidance",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-007",
+      "role": "pilot",
+      "topic": "Competency",
+      "statement": "Proof of pilot competency may be required during an Open category flight.",
+      "answer": true,
+      "explanation": "Open category rules include competency requirements and may require carrying proof (depending on the subcategory/operation).",
+      "references": [
+        {
+          "label": "CAA – Drone Code (IDs/competency)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        },
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-008",
+      "role": "pilot",
+      "topic": "Emergency response",
+      "statement": "Emergency response proximity rules apply even if the drone is otherwise lawful.",
+      "answer": true,
+      "explanation": "There are specific restrictions about flying close to emergency response activities; compliance is required even if other requirements are met.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (emergencies)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-009",
+      "role": "pilot",
+      "topic": "VLOS definition",
+      "statement": "A pilot can rely on a live video feed instead of unaided vision to maintain VLOS.",
+      "answer": false,
+      "explanation": "VLOS is defined as continuous unaided visual contact; a camera feed is not a substitute for VLOS.",
+      "references": [
+        {
+          "label": "2019/947 – definitions (VLOS)",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/2"
+        },
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-010",
+      "role": "pilot",
+      "topic": "Follow‑me",
+      "statement": "Follow-me mode is a recognised exception to standard VLOS rules.",
+      "answer": true,
+      "explanation": "Follow‑me mode is recognised in the Open category rules (within limits) as an exception to standard VLOS wording.",
+      "references": [
+        {
+          "label": "2019/947 – Open category requirements",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-011",
+      "role": "pilot",
+      "topic": "MTOM",
+      "statement": "A pilot is responsible for checking the maximum take-off mass before flying.",
+      "answer": true,
+      "explanation": "Open category requirements include checks linked to the aircraft’s characteristics and the intended subcategory/limits.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (categories/weights)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-012",
+      "role": "pilot",
+      "topic": "Conditions",
+      "statement": "A pilot may continue flying if weather deteriorates but control is maintained.",
+      "answer": false,
+      "explanation": "If conditions change such that safe flight can’t be assured, the pilot must take appropriate action, including discontinuing the flight where required.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (fly safely)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-013",
+      "role": "pilot",
+      "topic": "Reasonable belief",
+      "statement": "A remote pilot offence requires consideration of what they reasonably believed.",
+      "answer": true,
+      "explanation": "Remote pilot offences include a “reasonable belief” concept for planned Open category flights.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-014",
+      "role": "pilot",
+      "topic": "Night",
+      "statement": "Night flying is automatically illegal for all drones.",
+      "answer": false,
+      "explanation": "There is no universal ‘night flying’ ban in these instruments; legality depends on category, conditions, and compliance with applicable requirements.",
+      "references": [
+        {
+          "label": "CAA – Flying drones guidance",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-015",
+      "role": "pilot",
+      "topic": "Specific ops",
+      "statement": "A pilot must comply with operator procedures during a Specific category flight.",
+      "answer": true,
+      "explanation": "Specific category operations require compliance with authorised limitations and the operator’s procedures/operations manual.",
+      "references": [
+        {
+          "label": "2019/947 – Specific category framework",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-016",
+      "role": "pilot",
+      "topic": "Personal duty",
+      "statement": "A pilot commits no offence if they are following unlawful instructions.",
+      "answer": false,
+      "explanation": "Pilot duties are personal. If the pilot breaches a relevant requirement, they can still be liable even if instructed.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-017",
+      "role": "pilot",
+      "topic": "VLOS lapse",
+      "statement": "Losing VLOS briefly due to distraction may still constitute an offence.",
+      "answer": true,
+      "explanation": "The requirement is continuous VLOS (unless an exception applies). A “brief lapse” is still a lapse.",
+      "references": [
+        {
+          "label": "2019/947 – VLOS definition",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/2"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-018",
+      "role": "pilot",
+      "topic": "Geo-awareness",
+      "statement": "A pilot may ignore geo-awareness warnings if the airspace looks clear.",
+      "answer": false,
+      "explanation": "Geo-awareness warnings are part of preventing airspace breaches; ignoring them can contribute to a breach.",
+      "references": [
+        {
+          "label": "CAA – Flying drones guidance",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-019",
+      "role": "pilot",
+      "topic": "Emergency instruction",
+      "statement": "A pilot must comply with emergency service instructions if given.",
+      "answer": true,
+      "explanation": "Emergency response proximity rules require pilots to act to avoid interference and comply with relevant restrictions/instructions.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (emergencies)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "P-020",
+      "role": "pilot",
+      "topic": "Payment",
+      "statement": "Being unpaid means pilot offences cannot apply.",
+      "answer": false,
+      "explanation": "Payment/commercial status does not remove regulatory duties or offences.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-021",
+      "role": "operator",
+      "topic": "Authorisation",
+      "statement": "An operator commits an offence if they permit a flight without required authorisation.",
+      "answer": true,
+      "explanation": "Operators must not cause or permit flight unless Open requirements are met OR a valid Specific/CERTIFIED basis exists.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        },
+        {
+          "label": "2019/947 – categories & authorisation",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-022",
+      "role": "operator",
+      "topic": "Role split",
+      "statement": "Only the pilot can be responsible for an unlawful flight.",
+      "answer": false,
+      "explanation": "Operator liability is distinct: “cause or permit” unlawful operation can be an offence.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-023",
+      "role": "operator",
+      "topic": "Registration",
+      "statement": "Operator registration may be required even for sub-250g drones.",
+      "answer": true,
+      "explanation": "Registration duties can arise based on capability (e.g., sensors capturing personal data), not just weight.",
+      "references": [
+        {
+          "label": "2019/947 – registration framework",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – registration/IDs",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-024",
+      "role": "operator",
+      "topic": "Display ID",
+      "statement": "Failure to display a registration number can be an offence.",
+      "answer": true,
+      "explanation": "Display/label requirements are relevant requirements that can be offence‑backed.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-025",
+      "role": "operator",
+      "topic": "Designate pilot",
+      "statement": "An operator must designate a remote pilot for Open category flights.",
+      "answer": true,
+      "explanation": "Open category obligations include designation of the remote pilot.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        },
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-026",
+      "role": "operator",
+      "topic": "Ops manual",
+      "statement": "Operations manuals are only required for commercial flights.",
+      "answer": false,
+      "explanation": "Specific category governance requirements (including manuals) apply regardless of payment.",
+      "references": [
+        {
+          "label": "2019/947 – Specific category obligations",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-027",
+      "role": "operator",
+      "topic": "Independence",
+      "statement": "An operator offence can occur even if the pilot is competent.",
+      "answer": true,
+      "explanation": "Operator duties (authorisation, procedures, record keeping, etc.) are separate from pilot competency.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-028",
+      "role": "operator",
+      "topic": "Records",
+      "statement": "Lack of record-keeping can amount to a criminal offence.",
+      "answer": true,
+      "explanation": "Record‑keeping is a relevant requirement in Specific/LUC contexts and can be offence-backed.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-029",
+      "role": "operator",
+      "topic": "Assurances",
+      "statement": "An operator may rely on pilot assurances alone for compliance.",
+      "answer": false,
+      "explanation": "Operators have positive duties; relying solely on assurances may not satisfy compliance expectations.",
+      "references": [
+        {
+          "label": "2019/947 – operator responsibilities",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-030",
+      "role": "operator",
+      "topic": "Cause/permit",
+      "statement": "Causing or permitting is wider than personally flying.",
+      "answer": true,
+      "explanation": "“Cause or permit” captures authorising, facilitating, or allowing flights by others.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-031",
+      "role": "operator",
+      "topic": "LUC",
+      "statement": "An operator with a LUC may self-authorise certain flights.",
+      "answer": true,
+      "explanation": "LUC privileges can allow authorisation without applying for operational authorisation in specific circumstances.",
+      "references": [
+        {
+          "label": "2019/947 – LUC framework",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-032",
+      "role": "operator",
+      "topic": "Recreational",
+      "statement": "Registration obligations are optional for recreational operators.",
+      "answer": false,
+      "explanation": "No recreational exemption: if the criteria for registration/ID apply, they apply.",
+      "references": [
+        {
+          "label": "CAA – registration/IDs",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-033",
+      "role": "operator",
+      "topic": "Occurrence reporting",
+      "statement": "Failure to report safety occurrences may be an offence.",
+      "answer": true,
+      "explanation": "Reporting of safety-related occurrences can be offence-backed as a relevant requirement.",
+      "references": [
+        {
+          "label": "2019/947 – Article 19",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/19"
+        },
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-034",
+      "role": "operator",
+      "topic": "Absent operator",
+      "statement": "An operator can be prosecuted even if absent from the scene.",
+      "answer": true,
+      "explanation": "Operator liability attaches to causing/permitting the flight, not physical presence.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-035",
+      "role": "operator",
+      "topic": "Owner vs operator",
+      "statement": "Operator liability depends on aircraft ownership.",
+      "answer": false,
+      "explanation": "Owner, operator, and pilot can be different people. Liability follows the defined role.",
+      "references": [
+        {
+          "label": "2019/947 – definitions",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/2"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-036",
+      "role": "operator",
+      "topic": "Competency governance",
+      "statement": "Permitting a pilot to fly without competency may be an offence.",
+      "answer": true,
+      "explanation": "Designation/competency requirements for the remote pilot can be offence-backed for operators.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-037",
+      "role": "operator",
+      "topic": "Privacy",
+      "statement": "Operators must consider privacy and data protection obligations.",
+      "answer": true,
+      "explanation": "Authorisation frameworks require a statement of compliance with applicable rules, including privacy/data protection.",
+      "references": [
+        {
+          "label": "2019/947 – authorisation framework",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-038",
+      "role": "operator",
+      "topic": "No harm",
+      "statement": "An operator cannot commit an offence if no harm occurred.",
+      "answer": false,
+      "explanation": "Most of these offences are compliance-based; harm is not required to commit the offence.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-039",
+      "role": "operator",
+      "topic": "Restricted areas",
+      "statement": "Allowing flight in restricted airspace may be an operator offence.",
+      "answer": true,
+      "explanation": "If the operation breaches applicable restrictions/conditions, operator liability may follow.",
+      "references": [
+        {
+          "label": "CAA – Where you can fly",
+          "url": "https://www.caa.co.uk/drones/"
+        },
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "O-040",
+      "role": "operator",
+      "topic": "Geo updates",
+      "statement": "Operators are responsible for ensuring geo-awareness updates.",
+      "answer": true,
+      "explanation": "Geo-awareness updates are an operator-side duty in the Open category relevant requirements.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-041",
+      "role": "both",
+      "topic": "Roles",
+      "statement": "The same person can be both operator and remote pilot.",
+      "answer": true,
+      "explanation": "The legal roles are defined separately and can overlap for a single individual.",
+      "references": [
+        {
+          "label": "2019/947 – definitions",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/2"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-042",
+      "role": "both",
+      "topic": "Double charging",
+      "statement": "If the same person is operator and pilot, they are charged twice.",
+      "answer": false,
+      "explanation": "The offences framework prevents duplicate liability for certain pilot offences where the pilot is also the operator.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-043",
+      "role": "both",
+      "topic": "Separate offences",
+      "statement": "Both operator and pilot can commit separate offences on the same flight.",
+      "answer": true,
+      "explanation": "The operator and the remote pilot have different duties; both can be liable if different relevant requirements are breached.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-044",
+      "role": "both",
+      "topic": "Objective category",
+      "statement": "A lawful flight category depends on objective conditions, not intention.",
+      "answer": true,
+      "explanation": "Category classification is determined by the rules (open/specific/certified) and the operation’s characteristics.",
+      "references": [
+        {
+          "label": "2019/947 – categories",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-045",
+      "role": "both",
+      "topic": "Camera/VLOS",
+      "statement": "Cameras determine whether VLOS rules apply.",
+      "answer": false,
+      "explanation": "VLOS is defined independently of payload or sensors; a camera does not change VLOS requirements.",
+      "references": [
+        {
+          "label": "2019/947 – VLOS definition",
+          "url": "https://www.legislation.gov.uk/eur/2019/947/article/2"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-046",
+      "role": "both",
+      "topic": "Assemblies",
+      "statement": "Flying over assemblies always requires leaving the Open category.",
+      "answer": true,
+      "explanation": "Open category rules prohibit flight over assemblies of people. Such operations fall into higher categories/requirements.",
+      "references": [
+        {
+          "label": "2019/947 – Open category rules",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-047",
+      "role": "both",
+      "topic": "Filming",
+      "statement": "Drone law also regulates what can be filmed.",
+      "answer": false,
+      "explanation": "These instruments regulate safe operation. Filming/privacy issues are generally governed by other legal frameworks.",
+      "references": [
+        {
+          "label": "2019/947 – scope",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-048",
+      "role": "both",
+      "topic": "Reasonable belief split",
+      "statement": "Reasonable belief is relevant to pilot liability, not operator liability.",
+      "answer": true,
+      "explanation": "The remote pilot offence structure includes a reasonable belief element; operator offences focus on causing/permitting and compliance.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-049",
+      "role": "both",
+      "topic": "Other offences",
+      "statement": "A flight may be lawful under drone law but unlawful under other offences.",
+      "answer": true,
+      "explanation": "Even if drone rules are met, other laws (e.g., harassment/public order) may apply depending on conduct.",
+      "references": [
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-050",
+      "role": "both",
+      "topic": "Perception",
+      "statement": "Police perception of risk determines category.",
+      "answer": false,
+      "explanation": "Category classification is legal/technical (open/specific/certified) and depends on defined conditions.",
+      "references": [
+        {
+          "label": "2019/947 – categories",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-051",
+      "role": "both",
+      "topic": "IDs",
+      "statement": "Remote ID and registration obligations may apply simultaneously.",
+      "answer": true,
+      "explanation": "Regulatory requirements can stack (e.g., registration/marking/ID) depending on the operation and aircraft.",
+      "references": [
+        {
+          "label": "2019/947",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        },
+        {
+          "label": "CAA – Drones",
+          "url": "https://www.caa.co.uk/drones/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-052",
+      "role": "both",
+      "topic": "BVLOS Specific",
+      "statement": "BVLOS is permitted in the Specific category with authorisation.",
+      "answer": true,
+      "explanation": "Specific category operations can include BVLOS where risk assessed and authorised/privileged under the framework.",
+      "references": [
+        {
+          "label": "2019/947 – Specific category",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-053",
+      "role": "both",
+      "topic": "Emergencies",
+      "statement": "Emergency service proximity restrictions apply across categories.",
+      "answer": true,
+      "explanation": "Emergency response proximity is addressed within both Open and Specific operational requirements and related national restrictions.",
+      "references": [
+        {
+          "label": "CAA – Drone Code (emergencies)",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-054",
+      "role": "both",
+      "topic": "Toys",
+      "statement": "A drone being toy-like automatically removes legal duties.",
+      "answer": false,
+      "explanation": "Only specific toy exemptions apply; otherwise the rules still apply depending on aircraft/operation characteristics.",
+      "references": [
+        {
+          "label": "CAA – Drone Code",
+          "url": "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/drone-code/"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-055",
+      "role": "both",
+      "topic": "Conditions",
+      "statement": "Failure to comply with conditions can still be an offence even if authorised.",
+      "answer": true,
+      "explanation": "Authorisations/privileges include conditions; breaching conditions can trigger offence-backed noncompliance.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-056",
+      "role": "both",
+      "topic": "Safety focus",
+      "statement": "Unmanned aircraft law is primarily safety-focused, not intent-focused.",
+      "answer": true,
+      "explanation": "The framework is risk- and safety-based. Intent may be relevant for other offences, but category legality is objective.",
+      "references": [
+        {
+          "label": "2019/947 – purpose",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-057",
+      "role": "both",
+      "topic": "Reasonable care defence",
+      "statement": "A defence exists where the breach was not avoidable by reasonable care.",
+      "answer": true,
+      "explanation": "There is a statutory defence where contravention was due to a cause not avoidable by reasonable care.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-058",
+      "role": "both",
+      "topic": "Start with roles",
+      "statement": "Pilot and operator roles should be identified before considering offences.",
+      "answer": true,
+      "explanation": "Because offences split by role (operator vs remote pilot), the correct starting point is role identification.",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-059",
+      "role": "both",
+      "topic": "Payment test",
+      "statement": "Payment or commercial gain is the main test for legality.",
+      "answer": false,
+      "explanation": "Legality depends on category conditions/authorisation, not whether the pilot is paid.",
+      "references": [
+        {
+          "label": "2019/947 – categories",
+          "url": "https://www.legislation.gov.uk/eur/2019/947"
+        }
+      ],
+      "caseExamples": []
+    },
+    {
+      "id": "B-060",
+      "role": "both",
+      "topic": "Strict liability",
+      "statement": "Drone offences are strict liability with no defences.",
+      "answer": false,
+      "explanation": "Defences and mental element concepts exist (e.g., reasonable belief, reasonable care).",
+      "references": [
+        {
+          "label": "Offences Regs 2025",
+          "url": "https://www.legislation.gov.uk/uksi/2025/1284/contents/made"
+        },
+        {
+          "label": "ATMUA Act 2021",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/12"
+        }
+      ],
+      "caseExamples": []
+    }
+  ]
+}
